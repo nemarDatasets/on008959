@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MetaMosquito",
+  "description": "Intracranial (stereo-EEG) recordings from patients with drug-resistant focal epilepsy performing a preregistered audiovisual detection task at near-threshold unimodal intensity. Participants reported stimulus presence or absence irrespective of modality, then rated their confidence. The dataset provides preprocessed high-gamma activity epoched to stimulus onset and to the detection response, supporting investigation of supramodal neural coding of detection and confidence.",
+  "methods_description": "Patients with drug-resistant focal epilepsy performed an audiovisual detection task with near-threshold unimodal stimuli, indicating stimulus presence or absence and then reporting confidence. High-gamma activity was sampled at 512 Hz and segmented into epochs locked to stimulus onset or to the detection response. Channels and trials with artefacts were removed.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -19,6 +21,31 @@
     "Louise Goupil": {},
     "Nathan Faivre": {}
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "confidence"
+    },
+    {
+      "term": "detection"
+    },
+    {
+      "term": "multisensory perception"
+    },
+    {
+      "term": "high-gamma activity"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008959.v1.0.1",
@@ -44,12 +71,12 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "4.20 GB (41 files)"
   ],
   "formats": [
     ".csv",
@@ -57,33 +84,6 @@
     ".json",
     ".md",
     ".tsv"
-  ],
-  "description": "Intracranial (stereo-EEG) recordings from patients with drug-resistant focal epilepsy performing a preregistered audiovisual detection task at near-threshold unimodal intensity. Participants reported whether a stimulus was present or absent, irrespective of modality, and then rated their confidence. The dataset provides high-gamma activity epoched to stimulus onset and to the detection response, and was used to test whether detection and confidence rely on shared (supramodal) or separate neural markers.",
-  "methods_description": "Patients performed an audiovisual detection task with near-threshold unimodal stimuli, reporting stimulus presence or absence and then their confidence. High-gamma activity was sampled at 512 Hz and segmented into epochs locked to stimulus onset or to the detection response. Channels and trials with artefacts were removed during preprocessing.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "stereo-EEG"
-    },
-    {
-      "term": "confidence"
-    },
-    {
-      "term": "detection"
-    },
-    {
-      "term": "high-gamma activity"
-    },
-    {
-      "term": "audiovisual perception"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    }
   ],
   "source_hash": "e3d7bcd0a5e14ffa1830e8e9b56abc429cf345402bc0fda7b4352195db3121aa"
 }
