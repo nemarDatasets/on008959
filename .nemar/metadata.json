@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MetaMosquito",
-  "description": "Intracranial (stereo-EEG) recordings from patients with drug-resistant focal epilepsy performing a preregistered audiovisual detection task at near-threshold unimodal intensity. Participants reported stimulus presence or absence irrespective of modality, then rated their confidence. The dataset provides preprocessed high-gamma activity epoched to stimulus onset and to the detection response, supporting investigation of supramodal neural coding of detection and confidence.",
-  "methods_description": "Patients with drug-resistant focal epilepsy performed an audiovisual detection task with near-threshold unimodal stimuli, indicating stimulus presence or absence and then reporting confidence. High-gamma activity was sampled at 512 Hz and segmented into epochs locked to stimulus onset or to the detection response. Channels and trials with artefacts were removed.",
+  "description": "Intracranial (stereo-EEG) recordings from patients with drug-resistant focal epilepsy performing an audiovisual detection task at unimodal near-threshold intensity. Participants reported whether a stimulus was present or absent, irrespective of modality, and then rated their confidence. The dataset provides preprocessed high-gamma activity, epoched to stimulus onset and to the detection response, to test whether detection and confidence rely on shared (supramodal) or separate neural markers.",
+  "methods_description": "Patients with drug-resistant focal epilepsy performed a preregistered audiovisual detection task with near-threshold unimodal stimuli, followed by confidence reports. High-gamma activity was sampled at 512 Hz and segmented into epochs locked to stimulus onset and to the detection response. Channels and trials with artefacts were removed during preprocessing.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -32,13 +32,13 @@
       "term": "confidence"
     },
     {
-      "term": "detection"
-    },
-    {
-      "term": "multisensory perception"
+      "term": "perceptual detection"
     },
     {
       "term": "high-gamma activity"
+    },
+    {
+      "term": "multisensory perception"
     },
     {
       "term": "Epilepsy",
@@ -83,7 +83,8 @@
     ".fif",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "e3d7bcd0a5e14ffa1830e8e9b56abc429cf345402bc0fda7b4352195db3121aa"
+  "source_hash": "3dd73a880dc403c78ef0265e7a0bf50c9a80542a258873af383e98e6ee9cd38b"
 }
